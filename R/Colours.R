@@ -606,7 +606,39 @@ Bede_palettes <- list(
                             "Intactness_Global_Seagrass_27",
                             "Intactness_Global_Seagrass_28",
                             "Intactness_Global_Seagrass_29",
-                            "Intactness_Global_Seagrass_30")
+                            "Intactness_Global_Seagrass_30"),
+
+  `Global_Seagrass_Viridis`=Bede_cols(
+    "Viridis_Global_Seagrass_01",
+    "Viridis_Global_Seagrass_02",
+    "Viridis_Global_Seagrass_03",
+    "Viridis_Global_Seagrass_04",
+    "Viridis_Global_Seagrass_05",
+    "Viridis_Global_Seagrass_06",
+    "Viridis_Global_Seagrass_07",
+    "Viridis_Global_Seagrass_08",
+    "Viridis_Global_Seagrass_09",
+    "Viridis_Global_Seagrass_10",
+    "Viridis_Global_Seagrass_11",
+    "Viridis_Global_Seagrass_12",
+    "Viridis_Global_Seagrass_13",
+    "Viridis_Global_Seagrass_14",
+    "Viridis_Global_Seagrass_15",
+    "Viridis_Global_Seagrass_16",
+    "Viridis_Global_Seagrass_17",
+    "Viridis_Global_Seagrass_18",
+    "Viridis_Global_Seagrass_19",
+    "Viridis_Global_Seagrass_20",
+    "Viridis_Global_Seagrass_21",
+    "Viridis_Global_Seagrass_22",
+    "Viridis_Global_Seagrass_23",
+    "Viridis_Global_Seagrass_24",
+    "Viridis_Global_Seagrass_25",
+    "Viridis_Global_Seagrass_26",
+    "Viridis_Global_Seagrass_27",
+    "Viridis_Global_Seagrass_28",
+    "Viridis_Global_Seagrass_29",
+    "Viridis_Global_Seagrass_30")
 
 
   )
